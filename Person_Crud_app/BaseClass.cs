@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Person_Crud_app
+{
+    public abstract class BaseClass
+    {
+        public int Id { get; set; }
+    }
+}
